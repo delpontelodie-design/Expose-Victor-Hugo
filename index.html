@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victor Hugo : Le Républicain</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e74c3c;
+            --light: #f4f4f9;
+            --dark: #333;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--light);
+            color: var(--dark);
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1551201602-3f9456f41cd8?q=80&w=1000') center/cover;
+            color: var(--white);
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        header h1 { font-size: 3rem; margin-bottom: 10px; }
+        header p { font-style: italic; font-size: 1.2rem; }
+
+        nav {
+            background: var(--primary);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover { color: var(--accent); }
+
+        .container {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 20px;
+            background: var(--white);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+
+        h2 {
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .timeline {
+            border-left: 3px solid var(--primary);
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+
+        .event { margin-bottom: 15px; position: relative; }
+        .event b { color: var(--accent); }
+
+        .quote {
+            background: #fdf2f2;
+            border-left: 5px solid var(--accent);
+            padding: 20px;
+            margin: 20px 0;
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th { background-color: var(--primary); color: white; }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--dark);
+            color: white;
+            margin-top: 50px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Victor Hugo : Le Républicain</h1>
+    <p>"Quand la liberté rentrera, je rentrerai."</p>
+</header>
+
+<nav>
+    <a href="#evolution">Évolution Politique</a>
+    <a href="#exil">Combats en Exil</a>
+    <a href="#france">Combats en France</a>
+</nav>
+
+<div class="container" id="evolution">
+    <h2>I. L'Évolution Politique</h2>
+    <p>Initialement royaliste par influence maternelle, Victor Hugo se forge sa propre opinion en grandissant pour devenir une figure centrale du républicanisme français.</p>
+    
+    <div class="timeline">
+        <div class="event"><b>1825 :</b> Nommé chevalier de la Légion d'honneur.</div>
+        <div class="event"><b>1827 :</b> Rupture définitive avec la monarchie.</div>
+        <div class="event"><b>1830 :</b> Soutien à la révolution libérale de juillet.</div>
+        <div class="event"><b>1849 :</b> Élu représentant de la Seine à l’assemblée législative.</div>
+        <div class="event"><b>1850 :</b> Discours historiques sur le suffrage universel et la liberté de la presse.</div>
+        <div class="event"><b>1851 :</b> Résistance active au coup d’État de Louis-Napoléon Bonaparte.</div>
+    </div>
+
+    <div class="quote">
+        "Je suis de ceux qui pensent que l'on peut détruire la misère."
+    </div>
+</div>
+
+<div class="container" id="exil">
+    <h2>II. Les Combats en Exil (1851-1870)</h2>
+    <p>Pendant 19 ans, depuis Jersey puis Guernesey, Hugo devient la "conscience de la France".</p>
+    
+    <ul>
+        <li><b>1855 :</b> Installation à Guernesey après avoir été expulsé de Jersey.</li>
+        <li><b>Refus de l'amnistie :</b> Il refuse de rentrer sous le Second Empire, car l'amnistie efface la peine mais ne reconnaît pas son innocence politique.</li>
+        <li><b>Solidarité internationale :</b> Lettres de soutien aux insurgés polonais (1863) et aux combattants mexicains.</li>
+    </ul>
+
+    <table>
+        <tr>
+            <th>Date</th>
+            <th>Action de Résistance</th>
+        </tr>
+        <tr>
+            <td>1852</td>
+            <td>Proscrit par décret par Louis-Napoléon Bonaparte.</td>
+        </tr>
+        <tr>
+            <td>1860s</td>
+            <td>Utilisation de la presse pour mobiliser les révolutionnaires.</td>
+        </tr>
+    </table>
+</div>
+
+<div class="container" id="france">
+    <h2>III. Combats en France : Paix et Humanisme</h2>
+    <p>Son objectif : Guider les hommes vers la liberté et la paix universelle.</p>
+    
+    <p><span class="tag">Patrimoine</span> Défenseur des monuments (Notre-Dame). Pour Hugo, le discours patrimonial est indissociable du discours politique.</p>
+    <p><span class="tag">Social</span> Ses romans (comme <i>Les Misérables</i>) servent d'accélérateurs aux réformes sociales.</p>
+    <p><span class="tag">Justice</span> Lutte constante pour l'abolition de la peine de mort et la réforme des ateliers nationaux (travail pour les ouvriers).</p>
+    
+    <div class="timeline">
+        <div class="event"><b>1880 :</b> Vote de l'amnistie pour les Communards.</div>
+        <div class="event"><b>1882 :</b> Réélection triomphale au Sénat.</div>
+    </div>
+</div>
+
+<footer>
+    <p>Exposé de Français - La carrière politique de Victor Hugo</p>
+    <p><i>"Un poète est aussi un citoyen."</i></p>
+</footer>
+
+</body>
+</html>
